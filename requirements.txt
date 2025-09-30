@@ -1,0 +1,14 @@
+# TensorFlow y herramientas de ML
+tensorflow
+numpy==1.24.3
+matplotlib==3.7.1
+pillow==10.0.0
+scikit-learn==1.3.0
+# Para procesamiento de imágenes
+opencv-python==4.8.1.78
+# Para visualización del entrenamiento
+tensorboard==2.13.0
+# Opcional: Para aumentación de datos
+albumentations==1.3.1
+# Para crear interfaz de captura (opcional)
+streamlit==1.28.0
